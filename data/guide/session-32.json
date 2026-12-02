@@ -1,0 +1,81 @@
+{
+  "session": 32,
+  "bigIdea": "We are persons made for relationship, responsible for our own feelings, and Christ's forgiveness shuts down the inner judge so healing can flow.",
+  "objectives": [
+    "Explain the difference between a person in relationship and a Western 'individual'.",
+    "Describe what it means to be responsible for myself and responsible to others, not for them.",
+    "Identify the steps of the healing chain from forgiveness through to processing trauma."
+  ],
+  "openingQuestion": "How close can someone stand to you before it starts to feel a bit too close? Does it change with different people?",
+  "talkingPoints": [
+    "A person exists in a network of relationships, like Father, Son and Spirit; the rugged, self-sufficient individual is close to a picture of hell.",
+    "Each of us has a personal space; abuse can push that boundary out a long way, which is worth understanding with compassion.",
+    "Good-bad moral assessment shuts down intimacy, which is why Bruce calls morality's tree a tree of death.",
+    "I am responsible for my own thoughts, emotions and actions, and responsible to others, not for them; others are stimuli.",
+    "Self-responsibility is not self-fixing: forgiveness shuts down the judge, guilt drops, fear unlocks and the freeze releases."
+  ],
+  "whiteboard": "Draw six boxes in a staircase going downwards: 'Forgiveness received', 'Guilt removed', 'Fear unlocked', 'Amygdala switches to love', 'Freeze released', 'Trauma can process'. Label the arrows between them 'shuts down judge', 'unlocks', 'allows', 'releases' and 'enables'. Draw a padlock between guilt and fear to show the lock being opened.",
+  "discussion": [
+    {
+      "q": "What is the difference between being an 'individual' and being a 'person', and why might it matter for how we live?",
+      "lookFor": "Personhood is relational and modelled on the Trinity; independence without relationship isolates. Connect to friendships and church life."
+    },
+    {
+      "q": "Bruce's daughter said 'you freaked me' and he replied that he was only a stimulus. How do you react to that idea?",
+      "lookFor": "Some will find it freeing, others confronting. Clarify that it does not excuse hurtful behaviour; we are still responsible to love others."
+    },
+    {
+      "q": "Where do you tend to slip into the perpetrator, rescuer or victim role?",
+      "lookFor": "Encourage light, honest self-observation. Rescuing can look loving but disowns responsibility too."
+    },
+    {
+      "q": "Why might facing our deepest pain feel frightening, and what difference does it make to know Christ is at the bottom?",
+      "lookFor": "The accuser runs while we look inward; Christ at the bottom of the black hole changes fear into hope. Go gently."
+    }
+  ],
+  "activity": {
+    "name": "Own the feeling",
+    "minutes": 10,
+    "steps": [
+      "In pairs, each person thinks of a recent minor irritation (keep it low-stakes).",
+      "Say it first as 'You made me feel...' and notice how it sounds.",
+      "Rephrase it as 'When you did X, I felt Y' and notice the difference.",
+      "Discuss together what changes when we own our feelings.",
+      "Close by each praying silently: 'Holy Spirit, bring me what Jesus has here.'"
+    ]
+  },
+  "sensitivity": "This session mentions abuse expanding a person's personal space and the processing of trauma. Don't run the personal-space demonstration with anyone who seems uneasy, and make clear that 'responsible for my feelings' never means victims are to blame for abuse they suffered.",
+  "closing": "Father, Son and Spirit, you live in love and invite us into it as persons, not lonely individuals. Thank you that Christ's forgiveness quiets the judge within us. Spirit, help us own what is ours and love one another with what Jesus has. Amen.",
+  "fillBlanks": [
+    {
+      "text": "Self-responsibility is not ____: we take responsibility by asking the Spirit for what Jesus has.",
+      "answer": "self-fixing"
+    },
+    {
+      "text": "Another person is a ____: they can trigger but cannot cause my emotions.",
+      "answer": "stimulus"
+    },
+    {
+      "text": "Perpetrator, rescuer and victim roles make up the ____.",
+      "answer": "drama triangle"
+    },
+    {
+      "text": "____ is sharing another's core while remaining fully distinct.",
+      "answer": "Intimacy"
+    }
+  ],
+  "selfCheck": [
+    "I can explain why a person exists in relationship, not as an isolated individual.",
+    "I can describe the difference between being responsible for and responsible to someone.",
+    "I can recognise the steps of the healing chain that begins with forgiveness."
+  ],
+  "helper": {
+    "mayExperience": "People may feel challenged or defensive about owning their emotions, or relieved to stop carrying responsibility for others' feelings.",
+    "support": [
+      "Help them practise 'When you did X, I felt Y' in a safe conversation.",
+      "Respect their personal space and ask before coming close or offering touch in prayer.",
+      "Suggest couples or individual counselling where conflict patterns are entrenched."
+    ],
+    "avoid": "Avoid using 'you're responsible for your feelings' to dismiss someone who has genuinely been harmed."
+  }
+}

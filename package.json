@@ -1,0 +1,14 @@
+{
+  "name": "gospel-soul-health",
+  "private": true,
+  "description": "Build tools for the Gospel & Soul Health app and print workbooks",
+  "scripts": {
+    "build": "python3 build.py",
+    "pdf": "python3 build.py && node tools/build_pdfs.js",
+    "check": "node tools/check_app.js"
+  },
+  "devDependencies": {
+    "@fontsource/nunito-sans": "5.0.13",
+    "qrcode": "1.5.4"
+  }
+}

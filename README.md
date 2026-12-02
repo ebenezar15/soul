@@ -19,6 +19,7 @@ apart from the web font.
 | **Toolkit** | "What are you facing?" Twelve practical guides (anxiety, the inner critic, grief, unforgiveness, overthinking, addictive comforts, burnout, loneliness, conflict, trauma, religious fear, feeling far from God) with flow diagrams, steps, practices and sessions to revisit, plus every practice in the series in one searchable list |
 | **Glossary** | Every key term, A to Z, searchable and linked to its sessions |
 | **Quiz** | Ten random questions from the whole series or from one volume, with your best score saved |
+| **Workbooks** | The four print editions below, with cover previews and links |
 
 **Settings** (gear icon): seven colour schemes (Dawn, Olive Grove, Vine, River, Ember, Iris, Stone),
 auto/light/dark appearance and three text sizes. Progress, reflections and preferences are kept in
@@ -28,6 +29,19 @@ your browser's local storage.
 to Nunito Sans, a close free match loaded from Google Fonts, because Avenir Next is a licensed
 font that can't be freely embedded.
 
+## Print workbooks (graphic PDFs)
+
+Four A4 editions in `workbooks/`, built from the same data as the app, with the same diagrams and a QR code to every video:
+
+| Edition | Pages | For |
+| --- | --- | --- |
+| `Gospel-and-Soul-Health-Presenter-Guide.pdf` | 141 | Leaders: course pathways, facilitation principles, and a two-page plan per session (objectives, timing bar, talking points, whiteboard diagram, discussion with facilitator notes, activity, closing, answer key) |
+| `Gospel-and-Soul-Health-Helper-Guide.pdf` | 41 | Mentors and prayer ministers: role and listening skills, boundaries, referral flowchart, 8 core models, 12 situation guides (what to say, what to avoid, questions, when to refer), 6 case studies and a session companion |
+| `Gospel-and-Soul-Health-Learner-Workbook.pdf` | 142 | Self-study: a two-page spread per session (summary, visual map, concepts, missing words, reflection lines, practice tracker, quiz, self-rating), the New creation study, glossary and answers |
+| `Gospel-and-Soul-Health-Evaluation-Pack.pdf` | 35 | Pre- and post-course self-assessment with a radar profile, five knowledge checks, chapter rubrics, practice log, feedback forms, a presenter observation rubric, answer keys and a certificate |
+
+Rebuild them with `npm install` (once), then `npm run pdf`. Add `--palette=vine` (or olive, river, ember, iris, stone) to `node tools/build_pdfs.js` for another colour scheme. PDFs are set in Nunito Sans because Avenir Next is licensed and can't be embedded. The extra teaching content lives in `data/guide/`.
+
 ## Project layout
 
 ```
@@ -36,7 +50,12 @@ data/sessions/session-NN.json   structured notes per session (summary, key point
 data/extras.json                framework, big ideas, pathway, extended case studies, toolkit
 data/study-newcreation.json     the New creation in-depth study
 src/styles.css                  design tokens + palettes (all colours derive from two hues)
-src/app.js                      router, views, diagram engine, radial mind map, quiz
+src/diagram.js                  shared diagram engine and study visuals (app and PDFs)
+src/app.js                      router, views, radial mind map, quiz
+data/guide/                     presenter, helper, learner and evaluation content for the workbooks
+print/                          print stylesheet and edition builder
+tools/build_pdfs.js             renders workbooks/*.pdf with headless Chromium
+tools/check_app.js              smoke test for the app
 src/template.html               page shell
 build.py                        bundles everything into index.html
 ```

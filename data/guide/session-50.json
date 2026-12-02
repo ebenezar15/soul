@@ -1,0 +1,81 @@
+{
+  "session": 50,
+  "bigIdea": "Injustice locks forgiveness; placing justice in Jesus' hands, to whom all judgment is given, frees us to release and forgive.",
+  "objectives": [
+    "Explain why a God-given sense of injustice can lock the soul against forgiving.",
+    "Describe the two options: sharing Jesus' forgiveness, and the structured exercise.",
+    "Recognise that forgiving is not condoning and that resistant parts may need further care."
+  ],
+  "openingQuestion": "When you were a child, what did you say when you felt something was 'not fair'? How did grown-ups respond?",
+  "talkingPoints": [
+    "Our sense of injustice is good in origin: we bear the image of a just God and we have value.",
+    "Justice and mercy, as we picture them, collide and lock the soul, keeping us bonded to the person who hurt us.",
+    "Option one: ask the Holy Spirit to share Jesus' own love and forgiveness. For many people this is enough.",
+    "Option two: list abuse and neglect on both sides, confess your part, voice the hurt from a position of power and hand them to Jesus.",
+    "Forgiving is not condoning. If release won't come despite willingness, there may be parts of you not yet willing."
+  ],
+  "whiteboard": "Write 'Unjust, deliberate hurt' and draw an arrow down to a padlock labelled 'Locked: can't forgive'. Branch left to 'Option one: ask to share Jesus' forgiveness', and right to a column of steps: List abuse and neglect, Confess own part, Voice hurt and hand to Jesus. Join both branches at the bottom to 'Release and forgive'.",
+  "discussion": [
+    {
+      "q": "Why might simply telling someone to 'let it go' feel like telling them they are nothing?",
+      "lookFor": "Look for recognition that our sense of injustice reflects God's image and our value. Validate it rather than dismissing it."
+    },
+    {
+      "q": "How have you experienced the pull between God's justice and God's mercy when you've been hurt?",
+      "lookFor": "Let people share honestly. Bring in the idea that Christ reconciles these, and that God is not into revenge."
+    },
+    {
+      "q": "What is the difference between forgiving someone and condoning what they did, or reconciling with them?",
+      "lookFor": "Make clear that forgiving does not mean excusing, staying unsafe or giving up legal remedies. This is especially important for anyone who has been abused."
+    },
+    {
+      "q": "Why might Bruce include confessing your own part before voicing what the other did?",
+      "lookFor": "Answers may mention honesty, standing in Christ's finished work and speaking from strength rather than victimhood. Be careful that victims of abuse are never made to feel the abuse was their fault."
+    }
+  ],
+  "activity": {
+    "name": "Sharing Jesus' forgiveness",
+    "minutes": 10,
+    "steps": [
+      "Explain that this group exercise uses option one only; option two is best done privately or with a trusted helper.",
+      "Invite each person to bring to mind, privately, a smaller situation where they have felt it was 'not fair'.",
+      "Read John 15:9 aloud and rest for a moment in Jesus' love.",
+      "Pray together: 'Jesus, I don't have forgiveness for this; please share yours with me by your Spirit.'",
+      "Close in silence, reminding people that resistance is normal and that help is available if release doesn't come."
+    ]
+  },
+  "sensitivity": "Injustice may include abuse, including childhood or institutional abuse. Stress that forgiving is not condoning, excusing or returning to an unsafe person; never press someone to forgive, keep the structured exercise for private settings with a trained helper, and refer to a trauma-informed counsellor (and to appropriate authorities where safety is at risk).",
+  "closing": "Jesus, the Father has given all judgment to you, and you judge more wisely and more mercifully than we ever could. We place every injustice done to us into your hands. Holy Spirit, share with us Jesus' own love and forgiveness, and set our souls free.",
+  "fillBlanks": [
+    {
+      "text": "The internal bind where we cannot forgive because the hurt was unfair is the ____.",
+      "answer": "Injustice lock"
+    },
+    {
+      "text": "In the exercise we list what someone did that hurt and what they failed to do: ____.",
+      "answer": "Abuse and neglect"
+    },
+    {
+      "text": "Standing higher than the imagined offender puts us in a ____ rather than victimhood.",
+      "answer": "Position of power"
+    },
+    {
+      "text": "Grief tangled up with injustice is called ____.",
+      "answer": "Complicated grief"
+    }
+  ],
+  "selfCheck": [
+    "I can explain why a sense of injustice can make forgiveness feel impossible.",
+    "I can describe the two options Bruce gives for unlocking injustice.",
+    "I can explain why forgiving is not the same as condoning."
+  ],
+  "helper": {
+    "mayExperience": "Strong anger, hurt or fear may surface as people revisit what was done to them, and some may feel guilty for not yet being able to forgive. Others may feel a deep release.",
+    "support": [
+      "Offer to be present while they do the structured exercise privately, letting them lead and stop at any time.",
+      "Reassure them that forgiving does not mean reconciling, excusing or giving up appropriate legal or practical remedies.",
+      "If abuse is involved or parts of them still resist, connect them with a trauma-informed counsellor rather than forcing the process."
+    ],
+    "avoid": "Avoid pressuring anyone to forgive quickly or implying that a survivor of abuse is at fault."
+  }
+}

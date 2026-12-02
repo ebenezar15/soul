@@ -1,0 +1,81 @@
+{
+  "session": 53,
+  "bigIdea": "Our core pain is wrapped in layers of fear, control and anger, but Jesus is beneath it all, sharing the Father's love.",
+  "objectives": [
+    "Describe the layers around the black hole: terror, control, frustration, anger and the false self.",
+    "Explain why Bruce treats strong emotional reactions as clues to unhealed areas.",
+    "Apply the three truths in prayer for the hurting child within."
+  ],
+  "openingQuestion": "What is a small everyday thing that reliably gets under your skin, and why do you think it does?",
+  "talkingPoints": [
+    "At the core is pain, wrapped in terror of that pain; around that sits a need for control.",
+    "When control is breached we feel frustration and then anger, often out of proportion because someone has come near our core loss.",
+    "Chase your reactions: rather than running from them, go towards them as clues to deep, unhealed areas.",
+    "Personality models like the Enneagram map our false self, our strategies to be accepted, when acceptance has already been given.",
+    "'I am bad' is a lie: Christ is in you, he shares the Father's love, and the Spirit shares it with the little child within."
+  ],
+  "whiteboard": "Draw a set of concentric circles like an onion. Label them from the outside in: False self, Anger, Frustration, Need for control, Terror of the pain, and a dark centre marked Core pain (black hole). Then draw a cross beneath the centre labelled 'Jesus at the bottom', joined by the words 'held by', to show that healing comes from beneath.",
+  "discussion": [
+    {
+      "q": "Bruce says disproportionate anger often means someone has come near our core loss. Does that ring true in your experience?",
+      "lookFor": "Invite general examples rather than detailed confessions. Look for curiosity about reactions rather than shame."
+    },
+    {
+      "q": "What might change if we 'chased' our emotional reactions instead of running from them?",
+      "lookFor": "Reactions become information rather than failures, which can lead to growth and repair in relationships. Note this is best done gently, sometimes with support."
+    },
+    {
+      "q": "How can personality tools like the Enneagram be helpful, and where do they fall short in Bruce's view?",
+      "lookFor": "They describe our strategies for acceptance (the false self) but not the bottom; beneath them we are children of Father, Son and Spirit. Avoid debating the tool itself."
+    },
+    {
+      "q": "Bruce says 'I am bad' is a lie because the Father has always loved us. Why is that belief so hard to shift?",
+      "lookFor": "It formed early through magical thinking and can feel true in the body. Truth often needs to be received relationally, as love, not just argued."
+    }
+  ],
+  "activity": {
+    "name": "Holding the little one",
+    "minutes": 10,
+    "steps": [
+      "Explain that this guided prayer is optional; anyone can simply sit quietly and rest.",
+      "Invite people to close their eyes and picture themselves as a child at a mildly hard moment, not their most painful memory.",
+      "Guide them to put their arms around that child inwardly while you slowly read the three truths.",
+      "Pray aloud: 'Holy Spirit, take the love Jesus has from the Father and share it with this little one.' Allow two minutes of silence.",
+      "Invite a few words of response from anyone who wishes, without pressing for detail."
+    ]
+  },
+  "sensitivity": "Imagining the child within can surface painful or traumatic memories, so steer people towards mild moments, let anyone opt out, and have someone available to sit with a person who becomes distressed. Recommend a counsellor where needed, and a GP for anyone concerned about alcohol or other coping, as in the case study.",
+  "closing": "Father, you wanted us before creation, and nothing we have done makes us bad in your eyes. Jesus, thank you for living in us beneath every layer we have built. Holy Spirit, share with the little ones inside us the love the Father has for the Son. Amen.",
+  "fillBlanks": [
+    {
+      "text": "The self we construct to escape core pain and be accepted is the ____.",
+      "answer": "false self"
+    },
+    {
+      "text": "Around the terror of the pain sits a need for ____.",
+      "answer": "control"
+    },
+    {
+      "text": "Bruce sees the ____ as a useful map of our false selves.",
+      "answer": "Enneagram"
+    },
+    {
+      "text": "When control is breached we feel frustration and then ____.",
+      "answer": "anger"
+    }
+  ],
+  "selfCheck": [
+    "I can describe the layers that surround the black hole.",
+    "I can explain why a strong reaction may be a clue to deeper pain.",
+    "I can pray the three truths for the child within me."
+  ],
+  "helper": {
+    "mayExperience": "Some may feel embarrassed as they recognise their own anger or control, or tender as they picture themselves as a child. Others may feel nothing at first, which is fine.",
+    "support": [
+      "Normalise strong reactions as clues, not proof of being bad.",
+      "Offer to pray the three truths with them, slowly and without pressure.",
+      "Encourage counselling, or a GP visit, where anger, drinking or other coping is hard to manage."
+    ],
+    "avoid": "Avoid treating someone's anger simply as sin to repent of without listening for the pain beneath it."
+  }
+}

@@ -578,3 +578,11 @@ footer.foot { max-width: 1240px; margin: 0 auto; padding-block: 24px 40px; paddi
 .read-group li { font-size: var(--fs-sm); padding-bottom: 10px; border-bottom: 1px solid var(--line); }
 .read-group li a { text-decoration: none; }
 .read-group li p { color: var(--muted); font-size: var(--fs-xs); margin-top: 3px; }
+
+/* ---------- Print workbooks ---------- */
+.wb-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 18px; }
+.wb { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 20px; padding: 20px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); align-items: start; }
+.wb-cover img { display: block; width: 168px; height: auto; border-radius: 6px; box-shadow: var(--shadow); border: 1px solid var(--line); }
+.wb-cover:hover img { transform: translateY(-2px); }
+.wb-list { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: var(--fs-sm); }
+@media (max-width: 560px) { .wb { grid-template-columns: 1fr; } .wb-cover img { width: 140px; } }

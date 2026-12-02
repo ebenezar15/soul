@@ -1,0 +1,324 @@
+{
+  "situations": {
+    "anxiety": {
+      "say": [
+        "‘You don’t have to make this feeling go away for me. I’m happy just to sit with you in it.’",
+        "‘Let’s slow down together for a moment. Can you feel your feet on the floor?’",
+        "‘There’s no telling-off waiting for you here, from me or from God.’"
+      ],
+      "avoid": [
+        "‘Just trust God and stop worrying’ – adds guilt, which locks fear in",
+        "‘Anxiety is a sin’ – turns fear into shame and condemnation",
+        "Rushing to fix or reassure – tells them their feelings are unwelcome"
+      ],
+      "questions": [
+        "What do you notice happening in your body when the fear comes?",
+        "When does the fear tend to be loudest, and what is usually going on then?",
+        "If the fear had a voice, what would it be saying about you or about God?"
+      ],
+      "referWhen": [
+        "Panic attacks that are frequent, or that stop them working, sleeping or leaving home",
+        "Chest pain, breathlessness or other physical symptoms that have not been checked by a doctor",
+        "Any mention of feeling hopeless, wanting to escape life or thoughts of self-harm"
+      ]
+    },
+    "shame": {
+      "say": [
+        "‘That voice sounds very harsh. I wonder whether it is really God speaking.’",
+        "‘You are not on trial here. I’m not keeping any records.’",
+        "‘Scripture says God is greater than our condemning hearts. What might that mean for you today?’"
+      ],
+      "avoid": [
+        "‘Well, you did do wrong’ – joins the accuser in the courtroom",
+        "‘You’re amazing, don’t be silly’ – praise is still a good/bad judgment",
+        "Arguing them out of the feeling – leaves them feeling unheard and alone"
+      ],
+      "questions": [
+        "What does the critical voice usually say to you, word for word?",
+        "Whose voice does it remind you of, and when did you first hear it?",
+        "What would change if that voice were not God’s voice at all?"
+      ],
+      "referWhen": [
+        "Persistent self-hatred, or talk of deserving to be punished or hurt",
+        "Self-harm, or thoughts that others would be better off without them",
+        "Shame so strong that they stop eating, sleeping or functioning day to day"
+      ]
+    },
+    "grief": {
+      "say": [
+        "‘I’m so sorry. Would you tell me about them?’",
+        "‘There’s no right way or right timetable to grieve. Whatever you’re feeling is welcome here.’",
+        "‘You don’t have to be thankful or strong with me. You can just be sad.’"
+      ],
+      "avoid": [
+        "‘They’re in a better place’ – can silence grief and add guilt",
+        "‘Everything happens for a reason’ – makes God the author of the loss",
+        "Setting a deadline to move on – grief cannot be fixed, only grieved"
+      ],
+      "questions": [
+        "What do you miss most about them, or about how life used to be?",
+        "What do you still wish you could say to them?",
+        "Where in your day does the loss hit hardest?"
+      ],
+      "referWhen": [
+        "Talk of wanting to join the person who died, or of not wanting to go on living",
+        "Months of being unable to eat, sleep or manage daily life, with no easing",
+        "Heavy reliance on alcohol, medication or other substances to get through"
+      ]
+    },
+    "injustice": {
+      "say": [
+        "‘What happened to you was wrong. It matters, and it makes sense that you can’t just let it go.’",
+        "‘You don’t have to manufacture forgiveness. We can ask the Spirit to share Jesus’ forgiveness with you.’",
+        "‘There’s no rush. Forgiveness forced too early rarely lasts.’"
+      ],
+      "avoid": [
+        "‘You just have to forgive and forget’ – makes forgiveness a law to obey",
+        "Minimising what happened – denies the real injustice they feel",
+        "Pushing reconciliation with someone unsafe – forgiveness is not returning to harm"
+      ],
+      "questions": [
+        "What exactly was done to you, and what was left undone that should have been?",
+        "What has this cost you, and what would justice look like to you?",
+        "What happens inside you when you imagine handing this person over to Jesus?"
+      ],
+      "referWhen": [
+        "They are still being harmed or are not safe at home or in a relationship",
+        "Thoughts of revenge that include hurting someone, or a plan to do so",
+        "The harm involves abuse or a crime that may need reporting or legal advice"
+      ]
+    },
+    "spin": {
+      "say": [
+        "‘It sounds like your mind is working incredibly hard. That must be exhausting.’",
+        "‘Some problems can’t be solved, only grieved or handed over. You haven’t failed by not fixing this.’",
+        "‘Instead of thinking it through again, shall we ask the Spirit to share Jesus’ peace with you right here?’"
+      ],
+      "avoid": [
+        "‘Just stop thinking about it’ – trying harder only speeds the spin",
+        "Offering more solutions to try – feeds the problem-solving tornado",
+        "‘You’re overreacting’ – adds guilt that turbocharges the spin"
+      ],
+      "questions": [
+        "What is the question your mind keeps coming back to?",
+        "What makes this problem feel so important to who you are?",
+        "What do you usually reach for when the spinning gets too much?"
+      ],
+      "referWhen": [
+        "Weeks of very little sleep, or exhaustion that affects work, driving or safety",
+        "Signs of low mood or depression that persist, such as loss of interest in everything",
+        "Intrusive thoughts that frighten them, or repetitive checking they cannot stop"
+      ]
+    },
+    "comfort": {
+      "say": [
+        "‘That makes sense as a way of coping with real pain. What is the pain underneath?’",
+        "‘I’m not here to judge you. Let’s just notice together what happens.’",
+        "‘Jesus is with you even in those moments, not standing back in disgust.’"
+      ],
+      "avoid": [
+        "‘Just stop it and try harder’ – law strengthens the cycle (Romans 7)",
+        "Shocked or disgusted reactions – drive the habit further into hiding",
+        "Promising to keep secrets about danger – safety must come before confidentiality"
+      ],
+      "questions": [
+        "What is usually going on just before you reach for it?",
+        "What does it give you in the moment, and what does it cost you afterwards?",
+        "What would you be feeling if you didn’t have it to turn to?"
+      ],
+      "referWhen": [
+        "Dependence on alcohol, drugs, gambling or medication, or attempts to stop that bring withdrawal",
+        "Disordered eating, such as bingeing, purging or severe restriction",
+        "The behaviour puts them or others at risk, including children, driving or finances"
+      ]
+    },
+    "burnout": {
+      "say": [
+        "‘You sound worn right through. You are allowed to rest.’",
+        "‘God isn’t waiting for you at the top of the stairs. He is with you right here in the tiredness.’",
+        "‘What if the first step isn’t doing more, but letting yourself be loved?’"
+      ],
+      "avoid": [
+        "‘Just pray more and push through’ – adds another rung to the ladder",
+        "Piling on spiritual disciplines – turns abiding back into climbing",
+        "Taking over their responsibilities – be responsible to them, not for them"
+      ],
+      "questions": [
+        "Whose expectations are you trying to meet at the moment?",
+        "What do you fear would happen if you said no or stopped?",
+        "When did you last feel truly rested, and what was different then?"
+      ],
+      "referWhen": [
+        "Physical symptoms such as ongoing exhaustion, chest pain or illness that has not been checked",
+        "Signs of depression, or numbing with alcohol or other substances to switch off",
+        "Talk of not being able to go on, or that everyone would be better off without them"
+      ]
+    },
+    "lonely": {
+      "say": [
+        "‘That ache sounds very deep. Thank you for trusting me with it.’",
+        "‘You don’t have to earn a place here. You’re welcome as you are.’",
+        "‘Jesus has gone to the bottom of that empty place. You are not alone down there.’"
+      ],
+      "avoid": [
+        "‘Just get out more and join things’ – treats deep pain as a scheduling problem",
+        "‘You have God, so you shouldn’t feel lonely’ – shames a real human need",
+        "Becoming their only source of support – healthy help builds wider connection"
+      ],
+      "questions": [
+        "When do you feel the emptiness most?",
+        "What do you tend to do to keep that ache away?",
+        "What happens inside you when someone starts to get close?"
+      ],
+      "referWhen": [
+        "Hopelessness, or thoughts that life isn’t worth living",
+        "Withdrawal from everyone, or no longer looking after basic needs",
+        "Early attachment wounds that keep resurfacing and may need ongoing counselling"
+      ]
+    },
+    "conflict": {
+      "say": [
+        "‘Can we slow it down? What actually happened, just the facts?’",
+        "‘What were you feeling in that moment, and what did you need?’",
+        "‘What would you like to ask of them, as a request rather than a demand?’"
+      ],
+      "avoid": [
+        "Taking sides or deciding who’s right – turns your help into a courtroom",
+        "‘You made them angry’ – others are the stimulus, not the source",
+        "Carrying messages between people – be responsible to them, not for them"
+      ],
+      "questions": [
+        "What did you see or hear, separate from what you made of it?",
+        "Which of your values or needs felt threatened?",
+        "What do you think the other person might have been feeling and needing?"
+      ],
+      "referWhen": [
+        "Any fear of the other person, threats, violence or controlling behaviour at home",
+        "Children are being harmed or exposed to ongoing conflict or abuse",
+        "The relationship needs couples counselling or mediation beyond what a helper can offer"
+      ]
+    },
+    "trauma": {
+      "say": [
+        "‘You’re safe here, and we can go as slowly as you need. You can stop any time.’",
+        "‘You don’t have to tell me what happened. We can just notice how you are right now.’",
+        "‘Whatever happened, Christ at your very core has never been touched by it.’"
+      ],
+      "avoid": [
+        "Pressing for details of the trauma – can retraumatise without the right support",
+        "‘If you had more faith, it would go’ – adds threat and spiritual shame",
+        "Sudden touch or crowding their space – violation pushes personal space outward"
+      ],
+      "questions": [
+        "What do you notice in your body when you’re triggered?",
+        "What helps you feel even a little bit safer?",
+        "How much space around you feels comfortable right now?"
+      ],
+      "referWhen": [
+        "Flashbacks, losing time or ‘going blank’, which need a trauma-informed therapist",
+        "Ongoing danger, abuse or a crime that may need reporting",
+        "Self-harm, thoughts of suicide, or being unable to stay present and grounded"
+      ]
+    },
+    "religious": {
+      "say": [
+        "‘That sounds terrifying. No wonder you feel anxious.’",
+        "‘You’re allowed to question what you were taught. God isn’t threatened by your questions.’",
+        "‘What if, at the heart of everything, Jesus is simply asking, “Will you let me love you?”’"
+      ],
+      "avoid": [
+        "Quoting more threat-based verses – keeps the fear switch on",
+        "Dismissing their past church entirely – they need gentle space to untangle",
+        "Becoming their new spiritual authority – the New Covenant removes that hierarchy"
+      ],
+      "questions": [
+        "What picture of God did you grow up with?",
+        "What do you feel in your body when you think about God’s judgment?",
+        "Where did you first learn that God was angry with you?"
+      ],
+      "referWhen": [
+        "Compulsive confessing, praying or checking they can’t stop (possible scrupulosity)",
+        "Spiritual abuse by a leader or group that has left them unsafe or controlled",
+        "Despair, panic attacks or thoughts of self-harm linked to fear of hell"
+      ]
+    },
+    "far": {
+      "say": [
+        "‘Lots of people go through dry seasons. It doesn’t mean God has left you.’",
+        "‘You never put Christ in you, so you can’t lose him either.’",
+        "‘Would you like to ask the Spirit together to open your eyes to Christ already in you?’"
+      ],
+      "avoid": [
+        "‘You must have unconfessed sin’ – reinforces separation and the inner accuser",
+        "Prescribing more spiritual effort – turns abiding back into climbing",
+        "Dismissing it as a phase – leaves them feeling unheard and alone"
+      ],
+      "questions": [
+        "When did God start to feel far away, and what else was happening then?",
+        "Where do you picture God as being when you pray?",
+        "What would it be like if Christ were already within you right now?"
+      ],
+      "referWhen": [
+        "Flatness that goes beyond faith, such as no joy in anything, poor sleep or appetite changes",
+        "Hopelessness, or thoughts that life isn’t worth living",
+        "Spiritual dryness alongside signs of depression that last more than a few weeks"
+      ]
+    }
+  },
+  "cases": {
+    "DM": {
+      "openingLine": "‘Daniel, you carry a lot for a lot of people. I’d love to hear how you are, not how the church is.’",
+      "listenFor": [
+        "The inner voice saying ‘you could have done more’, and whether he believes it is God",
+        "How he uses wine and late-night work to switch off, without shaming him for it",
+        "Where he has become responsible for people’s feelings and choices rather than to them"
+      ],
+      "nextStep": "Gently suggest he talks openly with his GP or a counsellor about the drinking and exhaustion, and tries one evening a week without messages, praying ‘Spirit, share Jesus’ rest with me here’."
+    },
+    "RW": {
+      "openingLine": "‘Ruth, I’ve been thinking of you. Would you tell me about your husband?’",
+      "listenFor": [
+        "The ‘if onlys’ about the hospital decisions, and the anger she feels guilty for",
+        "Her image of life pouring out of a hole, and the daily routines that keep her reaching for him",
+        "Changes in sleep, appetite or interest in life that may need her GP’s attention"
+      ],
+      "nextStep": "Invite her to gather a few photos and memories and, when she is ready, say everything she still needs to say to him, with you or a trusted friend beside her."
+    },
+    "SK": {
+      "openingLine": "‘Sam, what happened was a real betrayal. You don’t have to pretend you’ve got past it with me.’",
+      "listenFor": [
+        "Whether Sam feels forgiveness is a law being demanded rather than something received",
+        "What ‘made right’ would mean to Sam, and what the betrayal has cost",
+        "Any signs that Sam is unsafe, or that the rage feels hard to contain"
+      ],
+      "nextStep": "Suggest Sam writes a list of what was done and not done, and Sam’s own part, then brings it to the couples counsellor or a prayer time where it can be voiced and handed to Jesus."
+    },
+    "AJ": {
+      "openingLine": "‘Amara, I don’t need you to have it all together. I’d just like to get to know you.’",
+      "listenFor": [
+        "The fear that ‘if people really knew me, they’d leave’",
+        "Early memories of being alone and earning attention through achievement",
+        "Her body’s panic response to criticism, and how often it happens"
+      ],
+      "nextStep": "Suggest she tries sending one ‘good enough’ email a day and simply notices, without judging, what happens in her body."
+    },
+    "MT": {
+      "openingLine": "‘Marcus, you’re welcome to sit wherever feels most comfortable. We can take this at your pace.’",
+      "listenFor": [
+        "Signs of triggers and ‘going blank’, without pressing him for details of the assault",
+        "The shame he carries from being told he lacked faith",
+        "Whether he has a trauma-informed therapist and medical support for his pain"
+      ],
+      "nextStep": "Gently encourage him to connect with a trauma-informed therapist, and offer to practise together drawing his personal space back in while breathing slowly."
+    },
+    "LH": {
+      "openingLine": "‘Leah, it sounds like you’ve been carrying a lot of fear about God. I’m really glad you’re still asking questions.’",
+      "listenFor": [
+        "The picture of God she grew up with, and the verses that frighten her",
+        "Repetitive confessing or praying that may be compulsive",
+        "Whether wanting to stop believing is about relief from fear rather than unbelief"
+      ],
+      "nextStep": "Invite her to read John 14:20 each day for a week and ask, ‘If this is true, where am I right now?’, and suggest a counsellor familiar with scrupulosity if the checking continues."
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "editions": {
+    "presenter": { "title": "Presenter Guide", "tagline": "Session plans, talking points, discussion prompts and answer keys for leading the course", "colour": "accent", "audience": "For teachers, group leaders and facilitators" },
+    "helper": { "title": "Helper Guide", "tagline": "Coming alongside people as they work through the material, with situation guides, listening tools and safeguarding", "colour": "third", "audience": "For small-group helpers, mentors and prayer ministers" },
+    "learner": { "title": "Learner Workbook", "tagline": "Summaries, visual maps, fill-ins, reflection space and practice trackers for all 59 sessions", "colour": "warm", "audience": "For self-study and group participants" },
+    "evaluation": { "title": "Evaluation Pack", "tagline": "Self-assessments, knowledge tests, rubrics, feedback forms and answer keys", "colour": "fg", "audience": "For learners, presenters and course organisers" }
+  },
+
+  "icons": [
+    { "key": "watch", "label": "Watch", "text": "Watch the session video. Scan the QR code or use the link." },
+    { "key": "see", "label": "See", "text": "Study the visual map. Diagrams carry the argument at a glance." },
+    { "key": "fill", "label": "Fill in", "text": "Complete the missing words. Answers are at the back." },
+    { "key": "reflect", "label": "Reflect", "text": "Write honestly. No one needs to see this but you." },
+    { "key": "practise", "label": "Practise", "text": "Choose one practice and track it for seven days." },
+    { "key": "check", "label": "Check", "text": "Answer the quiz and rate yourself against the ‘I can’ statements." }
+  ],
+
+  "pathways": [
+    { "name": "Full series", "meetings": "59 meetings", "length": "90 min each", "plan": "One session per meeting, with a review meeting after each chapter.", "best": "Church courses, ministry training, long-term groups" },
+    { "name": "Two-a-night", "meetings": "30 meetings", "length": "2 hours each", "plan": "Pair consecutive sessions. Watch both, then discuss using the diagrams from both.", "best": "Groups that want the whole series within a year" },
+    { "name": "Foundations", "meetings": "12 meetings", "length": "90 min each", "plan": "Sessions 1, 2, 6, 9, 21, 26, 31, 33, 38, 46, 51 and 59: the gospel of union and an overview of soul health.", "best": "Introductory groups, retreats, newcomers" },
+    { "name": "Soul-care intensive", "meetings": "8 blocks", "length": "Weekend", "plan": "Sessions 31, 32, 38, 41, 46, 49, 50 and 53, with extra time for practice and prayer.", "best": "Pastoral teams and prayer ministers" }
+  ],
+
+  "flow": [
+    { "label": "Welcome and check-in", "min": 10, "kind": "k3" },
+    { "label": "Opening question", "min": 5, "kind": "k2" },
+    { "label": "Watch the session", "min": 0, "kind": "k1", "video": true },
+    { "label": "Unpack the diagram", "min": 15, "kind": "k2" },
+    { "label": "Discussion", "min": 20, "kind": "k3" },
+    { "label": "Activity", "min": 0, "kind": "k1", "activity": true },
+    { "label": "Closing", "min": 5, "kind": "k2" }
+  ],
+
+  "principles": [
+    { "title": "Start from union, not separation", "text": "Every person in the room is already held in Christ. Never teach or pray from ‘outside’ (Sessions 2, 26)." },
+    { "title": "A love story, not a horror movie", "text": "No threat, no shaming and no urgency tactics. Fear shuts down learning and healing (Session 54)." },
+    { "title": "A circle, not a pyramid", "text": "Sit in a circle. You serve the group as a fellow child of God, not as a spiritual authority over it (Session 44)." },
+    { "title": "Responsible to, not for", "text": "Offer, invite and listen, but don’t carry people’s choices or feelings for them (Sessions 32, 57)." },
+    { "title": "Recursive, at each person’s pace", "text": "Healing spirals. Returning to old pain is not failure. Never push disclosure (Sessions 35, 59)." },
+    { "title": "Feelings welcome, judgment set aside", "text": "Model observations, feelings and needs, not good/bad verdicts, including praise (Session 47)." },
+    { "title": "Safety first", "text": "Know your referral pathway before the course starts. Some material touches trauma and abuse (Sessions 55–58)." }
+  ],
+
+  "prepChecklist": [
+    "Watch the session video yourself and note timings",
+    "Sketch the diagram once on paper before the meeting",
+    "Print or share the Learner Workbook pages",
+    "Read the sensitivity note and plan any adjustments",
+    "Arrange the room in a circle with a whiteboard visible",
+    "Have referral contacts to hand"
+  ],
+
+  "helperRole": {
+    "intro": "Helpers don’t fix people. They accompany them while the Holy Spirit takes what is Jesus’ and shares it with them (John 16:14). Your main tools are presence, listening, and a calm trust that Christ is already at the bottom of the person’s pain.",
+    "posture": {
+      "type": "contrast", "title": "Two postures", "leftTitle": "Fixing", "rightTitle": "Accompanying",
+      "nodes": [
+        { "id": "a", "label": "Diagnose and advise", "detail": "Rushing to answers.", "side": "left" },
+        { "id": "b", "label": "Carry their outcome", "detail": "Responsible for them.", "side": "left" },
+        { "id": "c", "label": "Correct feelings", "detail": "‘You shouldn’t feel that.’", "side": "left" },
+        { "id": "d", "label": "Push to the past", "detail": "Digging for memories.", "side": "left" },
+        { "id": "e", "label": "Listen and reflect", "detail": "Curious, unhurried.", "side": "right" },
+        { "id": "f", "label": "Responsible to them", "detail": "They own their choices.", "side": "right" },
+        { "id": "g", "label": "Welcome feelings", "detail": "Feelings are signals, not sins.", "side": "right" },
+        { "id": "h", "label": "Work with what surfaces", "detail": "The Spirit sets the pace.", "side": "right" }
+      ],
+      "edges": [ { "from": "a", "to": "e" }, { "from": "b", "to": "f" }, { "from": "c", "to": "g" }, { "from": "d", "to": "h" } ]
+    },
+    "ofnr": {
+      "type": "flow", "title": "Listening and speaking without judgment",
+      "nodes": [
+        { "id": "a", "label": "Observation", "detail": "What happened, without evaluation: ‘When you said…’" },
+        { "id": "b", "label": "Feeling", "detail": "‘I feel…’ Feelings belong to me; others are the stimulus." },
+        { "id": "c", "label": "Need or value", "detail": "‘…because I need or value…’" },
+        { "id": "d", "label": "Request", "detail": "‘Would you be willing to…?’ A request, not a demand." }
+      ],
+      "note": "From Marshall Rosenberg’s Nonviolent Communication, recommended in Sessions 42 and 47. As a helper, listen for the feeling and need behind someone’s judgment."
+    },
+    "skills": [
+      { "name": "Reflect back", "how": "‘It sounds like you felt alone when…’ Check you’ve understood before you add anything." },
+      { "name": "Name the feeling", "how": "Help people find words: hurt, scared, angry, ashamed, sad, lonely. Naming calms the body." },
+      { "name": "Slow down", "how": "Pause. Breathe together. Silence is not failure; it gives the Spirit room." },
+      { "name": "Ask, don’t tell", "how": "Open questions such as ‘What happens inside when…?’ instead of ‘You should…’" },
+      { "name": "Point to presence", "how": "‘Where is Jesus in this?’ Invite them to notice, rather than insisting on an answer." },
+      { "name": "Pray with, not at", "how": "Short, gentle prayers that ask the Spirit to share Jesus’ peace, comfort and forgiveness." }
+    ],
+    "boundaries": [
+      "Agree on confidentiality at the start, and its limits: risk of harm to self or others, or abuse of a child or vulnerable adult.",
+      "Meet in safe settings: in groups, in public spaces, or with another helper present where appropriate.",
+      "Keep within your training. You are a companion, not a therapist.",
+      "Never pressure anyone to share memories, forgive or reconcile before they are ready.",
+      "Keep brief, factual notes only if your church’s policy requires it, and store them securely.",
+      "Look after yourself: have your own supervisor, mentor or support."
+    ],
+    "referral": {
+      "type": "hierarchy", "title": "When to bring in more help",
+      "nodes": [
+        { "id": "a", "label": "Something concerning comes up", "detail": "In a group or one-to-one conversation." },
+        { "id": "b", "label": "Immediate danger?", "detail": "Suicide risk, self-harm, violence, a child at risk." },
+        { "id": "c", "label": "Yes: emergency services now", "detail": "Stay with them, call local emergency or crisis lines, inform your safeguarding lead." },
+        { "id": "d", "label": "No: is it beyond your role?", "detail": "Trauma, dissociation, addiction, abuse, persistent depression." },
+        { "id": "e", "label": "Refer and keep accompanying", "detail": "GP, counsellor or trauma specialist. You can stay a friend." },
+        { "id": "f", "label": "Within your role", "detail": "Keep listening and praying, using this guide." }
+      ],
+      "edges": [ { "from": "a", "to": "b" }, { "from": "b", "to": "c", "label": "yes" }, { "from": "b", "to": "d", "label": "no" }, { "from": "d", "to": "e", "label": "yes" }, { "from": "d", "to": "f", "label": "no" } ]
+    },
+    "selfCare": [
+      "Notice your own triggers. This material will stir your story too.",
+      "Practise what you share: receive before you give (‘let me love you’, Session 25).",
+      "Debrief with a supervisor or fellow helper, keeping confidentiality.",
+      "Keep sabbath rhythms. You are responsible to people, not for them.",
+      "Bring your own black hole to Jesus. Helpers heal recursively too."
+    ]
+  },
+
+  "coreModels": [
+    { "title": "The love/fear switch", "from": "situation:anxiety", "sessions": [54, 55] },
+    { "title": "The conscience’s court", "from": "situation:shame", "sessions": [38, 39, 40, 41] },
+    { "title": "The spin and escape cycle", "from": "situation:spin", "sessions": [46, 48] },
+    { "title": "Four ways we manage pain", "from": "situation:comfort", "sessions": [35, 46] },
+    { "title": "The black hole", "from": "situation:lonely", "sessions": [51, 52, 53] },
+    { "title": "Unlocking injustice", "from": "situation:injustice", "sessions": [50] },
+    { "title": "From bleeding to grieving", "from": "situation:grief", "sessions": [49] },
+    { "title": "From trigger to integration", "from": "situation:trauma", "sessions": [55, 56, 57] }
+  ],
+
+  "selfAssessment": {
+    "intro": "Rate each statement from 1 (not at all true for me) to 5 (very true for me). Complete it before the course and again at the end. This is a reflective tool to help you notice growth. It is not a clinical or diagnostic measure.",
+    "domains": [
+      { "name": "Union and love", "short": "Union", "items": ["I experience God as close rather than distant.", "I believe Christ is in me, even in the parts of me I dislike.", "I relate to God more from love than from fear.", "I could explain the gospel of union to a friend."] },
+      { "name": "The inner judge", "short": "Judge", "items": ["I can notice my inner accuser and answer it with the gospel.", "I don’t feel I must earn God’s acceptance.", "I can own my mistakes without spiralling into shame.", "I don’t need to keep confessing to stay forgiven."] },
+      { "name": "Emotions and body", "short": "Emotions", "items": ["I can name what I am feeling.", "I can stay with difficult feelings without numbing them.", "I notice where emotions sit in my body.", "I allow myself to grieve real losses."] },
+      { "name": "Coping and the spin", "short": "Coping", "items": ["I notice when my mind is spinning.", "My ways of comforting myself are mostly life-giving.", "I can tell what can be solved from what must be grieved.", "My comforts rarely create new losses or guilt."] },
+      { "name": "Relationships", "short": "Relating", "items": ["I can express feelings and needs without blaming.", "I feel responsible to people rather than for them.", "I can keep healthy boundaries.", "I can forgive without pretending something wasn’t wrong."] },
+      { "name": "Rest and integration", "short": "Rest", "items": ["I can rest without guilt.", "I accept parts of myself I used to reject.", "Past memories have less power over my present.", "Love flows from me to others more freely than before."] }
+    ]
+  },
+
+  "rubric": {
+    "title": "Presenter observation rubric",
+    "levels": ["Beginning", "Developing", "Proficient", "Exemplary"],
+    "criteria": [
+      { "name": "Faithfulness to content", "desc": ["Misrepresents key ideas", "Mostly accurate, some gaps", "Accurately conveys the session’s big idea", "Conveys the big idea clearly and links it to the whole series"] },
+      { "name": "Use of visuals", "desc": ["No diagram used", "Diagram shown but not explained", "Diagram explained step by step", "Diagram co-created with the group"] },
+      { "name": "Psychological safety", "desc": ["Pressure, shame or judgment present", "Generally safe; occasional pressure", "Warm, invitational, no pressure", "Safety named and modelled; sensitivities handled well"] },
+      { "name": "Facilitation", "desc": ["Mostly lecture", "Some discussion; a few voices dominate", "Most people engaged; good questions", "Group listens to each other; presenter mostly guides"] },
+      { "name": "Practice and application", "desc": ["No application", "Application mentioned", "Practice or activity done", "Practice done, debriefed and linked to daily life"] },
+      { "name": "Time and flow", "desc": ["Significantly over or under time", "Rushed or uneven", "On time with a good rhythm", "Flexible and on time, responsive to the group"] }
+    ]
+  },
+
+  "feedback": {
+    "session": ["The session’s big idea was clear to me.", "The diagram helped me understand.", "I felt safe to share or to stay quiet.", "I can see how this applies to my life.", "The pace was right."],
+    "course": ["My understanding of the gospel of union has grown.", "I relate to God more from love than fear.", "I have practical tools for my soul’s health.", "The presenters created a safe learning environment.", "The workbook materials were helpful.", "I would recommend this course to others."],
+    "open": ["What was most helpful for you?", "What would you change?", "Which session or idea stays with you most, and why?", "Is there anything you would like follow-up or support with?"]
+  }
+}

@@ -56,6 +56,31 @@ SECONDS = {1: 1699, 2: 1934, 3: 1143, 4: 1690, 5: 2145, 6: 1562, 7: 1140, 8: 138
 TOPIC_OVERRIDES = {28: "Propitiation revisited: no payment to God"}
 
 
+WORKBOOK_FILES = {"presenter": "Presenter-Guide", "helper": "Helper-Guide", "learner": "Learner-Workbook", "evaluation": "Evaluation-Pack"}
+
+
+def load_workbooks():
+    """Describe the print editions in workbooks/ (built by tools/build_pdfs.js), with a small cover thumbnail."""
+    import base64
+    import subprocess
+    import tempfile
+    editions = json.loads((ROOT / "data" / "guide" / "workbook.json").read_text())["editions"]
+    out = []
+    for key, stem in WORKBOOK_FILES.items():
+        pdf = ROOT / "workbooks" / f"Gospel-and-Soul-Health-{stem}.pdf"
+        if not pdf.exists():
+            continue
+        info = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout
+        pages = next((int(l.split()[-1]) for l in info.splitlines() if l.startswith("Pages:")), 0)
+        with tempfile.TemporaryDirectory() as tmp:
+            subprocess.run(["pdftoppm", "-png", "-r", "28", "-f", "1", "-l", "1", "-singlefile", str(pdf), f"{tmp}/c"], check=True)
+            thumb = "data:image/png;base64," + base64.b64encode(pathlib.Path(f"{tmp}/c.png").read_bytes()).decode()
+        e = editions[key]
+        out.append({"key": key, "title": e["title"], "tagline": e["tagline"], "audience": e["audience"],
+                    "file": f"workbooks/{pdf.name}", "pages": pages, "kb": pdf.stat().st_size // 1024, "thumb": thumb})
+    return out
+
+
 def load_sessions():
     where = {}
     for v in VOLUMES:
@@ -101,11 +126,15 @@ def main():
         "volumes": VOLUMES,
         "extras": json.loads((ROOT / "data" / "extras.json").read_text()),
         "study": json.loads((ROOT / "data" / "study-newcreation.json").read_text()),
+        "workbooks": load_workbooks(),
     }
+    (ROOT / "dist").mkdir(exist_ok=True)
+    (ROOT / "dist" / "soul-data.json").write_text(json.dumps(data, ensure_ascii=False))
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     tpl = (ROOT / "src" / "template.html").read_text()
     page = (tpl.replace("/*STYLES*/", (ROOT / "src" / "styles.css").read_text())
                .replace("/*DATA*/", blob)
+               .replace("/*VIZ*/", (ROOT / "src" / "diagram.js").read_text())
                .replace("/*APP*/", (ROOT / "src" / "app.js").read_text()))
     (ROOT / "dist").mkdir(exist_ok=True)
     (ROOT / "dist" / "artifact.html").write_text(page)
